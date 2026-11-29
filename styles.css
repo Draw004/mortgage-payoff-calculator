@@ -170,3 +170,48 @@
 /* FRE8K: composite controls must match adjacent standalone controls exactly. */
 .money-input,.input-suffix{height:42px;min-height:42px}
 .money-input input,.input-suffix input{height:40px;min-height:40px}
+
+/* UX stabilization: align tool global navigation with Carrowmont while keeping local anchors. */
+.site-header .brand-wordmark{white-space:nowrap;letter-spacing:.075em!important}
+.site-header .top-nav{gap:17px!important;align-items:center}
+.site-header .top-nav a{font-size:14px!important;font-weight:800!important;color:#123657!important;white-space:nowrap}
+.site-header .top-nav a[aria-current="page"]{color:#08766f!important;border-bottom:3px solid #0c9287;padding:12px 0 9px}
+.site-header .top-nav .global-search-link{border:1px solid #bfd4de;border-radius:999px;padding:9px 15px!important;background:#f8fbfc}
+.site-header .top-nav .global-search-link:hover{background:#edf8f6}
+.tool-local-bar{background:#f8fbfb;border-bottom:1px solid #d6e6e8}
+.tool-local-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:51px}
+.tool-local-bar .product-label{font-size:14px;font-weight:800;color:#31536d;text-decoration:none;white-space:normal;line-height:1.35}
+.tool-local-links{display:flex;align-items:center;flex-wrap:wrap;gap:19px}
+.tool-local-links a{color:#31536d;font-size:12.5px;font-weight:800;text-decoration:none;white-space:nowrap}
+.tool-local-links a:hover,.tool-local-links a:focus-visible{color:#08766f;text-decoration:underline}
+.tool-breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+.tool-breadcrumb .return-to-mycm{display:inline-flex;align-items:center;border:1px solid #b9dad5;background:#eaf8f5;border-radius:999px;padding:7px 12px}
+.tool-breadcrumb .return-to-mycm:hover,.tool-breadcrumb .return-to-mycm:focus-visible{background:#d8f2ec;text-decoration:underline}
+#planner,#how-it-works,#methodology,#faq{scroll-margin-top:98px}
+@media(max-width:1240px){.site-header .top-nav{display:none!important}.site-header .mobile-nav{display:block!important}}
+@media(max-width:720px){
+  .site-header .header-inner{align-items:center!important;flex-wrap:nowrap!important}
+  .tool-local-inner{display:grid;gap:7px;padding:9px 0 10px}
+  .tool-local-links{gap:8px 16px}
+  .tool-local-links a{font-size:12px}
+  .tool-breadcrumb .return-to-mycm{padding:8px 11px}
+  #planner,#how-it-works,#methodology,#faq{scroll-margin-top:80px}
+}
+@media(max-width:360px){.site-header .brand-wordmark{font-size:17px!important}.site-header .header-actions{gap:5px!important}}
+@media(max-width:460px){
+  .site-header .brand-wordmark{font-size:17px!important;letter-spacing:.045em!important}
+  .site-header .header-actions{gap:5px!important}
+  .site-header .locale-menu summary{gap:5px!important;padding:8px!important}
+  .site-header .locale-popover{position:fixed!important;left:14px!important;right:14px!important;top:72px!important;width:auto!important;max-width:none!important}
+}
+@media(max-width:395px){.site-header:not(.cm-global-header) .locale-globe{display:none!important}}
+
+/* Return affordance remains visible when a saved plan lands directly at #planner. */
+.planner-back-to-mycm{margin:0 0 14px;padding:0}
+.planner-back-to-mycm[hidden]{display:none!important}
+.planner-back-to-mycm a{display:inline-flex;align-items:center;min-height:38px;padding:7px 12px;background:#eaf8f5;border:1px solid #a9d9d2;border-radius:999px;color:#08766f;font-size:13px;font-weight:850;text-decoration:none}
+.planner-back-to-mycm a:hover,.planner-back-to-mycm a:focus-visible{background:#d8f2ec;text-decoration:underline}
+
+/* UX Stabilization: canonical shared header layout interoperates with legacy mortgage locale styles. */
+.cm-global-header #localeSummary{min-width:0!important}
+.cm-global-header .locale-menu{min-width:0}
